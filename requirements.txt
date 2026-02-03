@@ -1,0 +1,7 @@
+endee
+sentence-transformers
+openai
+fastapi
+uvicorn
+jinja2
+python-dotenv

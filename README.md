@@ -49,10 +49,9 @@ Endee acts as the **vector database layer**, responsible for:
 ├── embed.py # Embedding logic
 ├── store.py # Vector storage and search
 └── init.py
-## Setup and Execution Instructions
+ Setup and Execution Instructions
 
-### 1. Create virtual environment
-```bash
+ 1. Create virtual environment
 python -m venv venv
 venv\Scripts\activate
 
